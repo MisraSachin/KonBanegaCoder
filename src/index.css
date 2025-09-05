@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+body {
+  /* Point to the image in the public folder */
+  background-image: url('/kbc.jpg'); 
+  
+  /* Make the image cover the entire screen */
+  background-size: cover; 
+  
+  /* Center the image */
+  background-position: center; 
+  
+  /* Keep the background fixed during scroll */
+  background-attachment: fixed; 
+
+  /* Improve font rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
